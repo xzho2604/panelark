@@ -1,0 +1,46 @@
+# Privacy policy for Deer
+
+Effective date: 23 December 2026
+
+Deer is a Chrome extension for finding, opening and arranging browser tabs. The developer receives no data from it.
+
+## What the extension reads
+
+- The titles, addresses and state of your open tabs, to list, search, arrange and copy them.
+- Your recently closed tabs, bookmarks and browsing history, to show matches when you use the command bar.
+- Website icons, from Chrome's own store of icons on your device.
+
+If you give it access to websites in its settings, it also runs a small script in the pages you open.
+The script reacts when you click a link, hold the last-used-tab key or use a shortcut in a link preview. It also shows the command bar and the names and icons you gave your tabs.
+It does not save what you type or the text of the page.
+The extension also takes a small picture of the tab you are looking at, for the list of your last tabs.
+This access is off until you turn it on, and you can turn it off again in the settings.
+
+## What it saves on your device
+
+- Your settings.
+- The names and icons you give to tabs, and the pages you pinned, with their addresses.
+- The titles and addresses of up to 200 tabs that were closed by cleaning up, by closing all tabs or by the unused tabs setting, so you can open them again.
+- Until Chrome closes: the small pictures of recent tabs, and what it needs to undo a split or bring back a pinned tab.
+
+Chrome keeps this in your browser profile and deletes it when you remove the extension.
+In Incognito windows it takes no pictures and saves nothing to disk. It only remembers pinned and split tabs there while Chrome is open.
+
+## What leaves your device
+
+The extension has no server, analytics, advertising or accounts.
+It does not sell your data or share it with anybody.
+
+If you choose to search the web, Chrome sends that search to your default search engine.
+If you open an address or a shortcut such as "New Google Doc", Chrome opens that website as usual.
+Those services handle the request under their own privacy policies.
+
+## Limited Use
+
+The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.
+
+## Changes and contact
+
+Any change to this policy will be posted on this page with a new effective date.
+
+Questions: open an issue at <https://github.com/xzho2604/deer-extension/issues>.
