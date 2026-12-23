@@ -1,8 +1,8 @@
-# Privacy policy for Deer
+# Privacy policy for Panelark
 
 Effective date: 23 December 2026
 
-Deer is a Chrome extension for finding, opening and arranging browser tabs. The developer receives no data from it.
+Panelark is a Chrome extension for finding, opening and arranging browser tabs. The developer receives no data from it.
 
 ## What the extension reads
 
@@ -46,4 +46,4 @@ The use of information received from Google APIs will adhere to the Chrome Web S
 
 Any change to this policy will be posted on this page with a new effective date.
 
-Questions: open an issue at <https://github.com/xzho2604/deer-extension/issues>.
+Questions: open an issue at <https://github.com/xzho2604/panelark/issues>.
