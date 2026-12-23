@@ -20,10 +20,12 @@ This access is off until you turn it on, and you can turn it off again in the se
 
 - Your settings.
 - The names and icons you give to tabs, and the pages you pinned, with their addresses.
+- What you typed in the command bar when you picked a result, and which result it was, for up to 300 texts. It uses this to show that result higher the next time. For an open tab it also keeps the name of the website. Deleting a page from Chrome's history removes the page here, deleting all pages of a website removes the website, and turning off "Learn from what you pick" in the settings removes all of it.
 - The titles and addresses of up to 200 tabs that were closed by cleaning up, by closing all tabs or by the unused tabs setting, so you can open them again.
 - Until Chrome closes: the small pictures of recent tabs, and what it needs to undo a split or bring back a pinned tab.
 
 Chrome keeps this in your browser profile and deletes it when you remove the extension.
+If you save a backup in the settings, the extension writes your settings, names, pinned pages, closed tabs and learned results to a file on your device. The file stays there until you delete it.
 In Incognito windows it takes no pictures and saves nothing to disk. It only remembers pinned and split tabs there while Chrome is open.
 
 ## What leaves your device
@@ -32,6 +34,7 @@ The extension has no server, analytics, advertising or accounts.
 It does not sell your data or share it with anybody.
 
 If you choose to search the web, Chrome sends that search to your default search engine.
+If you choose to search a site such as YouTube, Chrome opens that site's search page with your text.
 If you open an address or a shortcut such as "New Google Doc", Chrome opens that website as usual.
 Those services handle the request under their own privacy policies.
 
