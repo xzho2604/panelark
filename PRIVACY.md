@@ -1,6 +1,6 @@
 # Privacy policy for Panelark
 
-Effective date: 23 December 2026
+Effective date: 31 December 2026
 
 Panelark is a Chrome extension for finding, opening and arranging browser tabs. The developer receives no data from it.
 
@@ -10,15 +10,15 @@ Panelark is a Chrome extension for finding, opening and arranging browser tabs. 
 - Your recently closed tabs, bookmarks and browsing history, to show matches when you use the command bar.
 - Website icons, from Chrome's own store of icons on your device.
 
-If you give it access to websites in its settings, it also runs a small script in the pages you open.
-The script reacts when you click a link, hold the last-used-tab key or use a shortcut in a link preview. It also shows the command bar and the names and icons you gave your tabs.
-It does not save what you type or the text of the page.
+If you give it access to websites, on its welcome page or in its settings, it also runs a small script in the pages you open.
+The script reacts when you click a link or press one of the extension's keys. It also shows the command bar and the names and icons you gave your tabs.
+To notice its keys, it looks at each key you press on a page. It does not save what you type or the text of the page.
 The extension also takes a small picture of the tab you are looking at, for the list of your last tabs.
 This access is off until you turn it on, and you can turn it off again in the settings.
 
 ## What it saves on your device
 
-- Your settings.
+- Your settings, which are the choices on the settings page and contain no web addresses.
 - The names and icons you give to tabs, and the pages you pinned, with their addresses.
 - What you typed in the command bar when you picked a result, and which result it was, for up to 300 texts. It uses this to show that result higher the next time. For an open tab it also keeps the name of the website. Deleting a page from Chrome's history removes the page here, deleting all pages of a website removes the website, and turning off "Learn from what you pick" in the settings removes all of it.
 - The titles and addresses of up to 200 tabs that were closed by cleaning up, by closing all tabs or by the unused tabs setting, so you can open them again.
@@ -29,6 +29,8 @@ If you save a backup in the settings, the extension writes your settings, names,
 In Incognito windows it takes no pictures and saves nothing to disk. It only remembers pinned and split tabs there while Chrome is open.
 
 ## What leaves your device
+
+If Chrome sync is on, Chrome saves your settings with your Google account and copies them to your other computers. Nothing else in the list above is copied.
 
 The extension has no server, analytics, advertising or accounts.
 It does not sell your data or share it with anybody.
